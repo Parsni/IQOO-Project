@@ -19,7 +19,7 @@ class BakingViewModel : ViewModel() {
         _uiState.asStateFlow()
 
     private val generativeModel = Firebase.ai.generativeModel(
-        modelName = "gemini-3.7-flash",
+        modelName = "gemini-3.5-flash-lite",
     )
 
     fun sendPrompt(bitmap: Bitmap, prompt: String) {

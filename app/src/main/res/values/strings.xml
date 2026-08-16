@@ -1,11 +1,12 @@
 <resources>
     <string name="app_name">My Application</string>
-    <string name="action_go">Go</string>
-    <string name="baking_title">Baking with Gemini</string>
+    <string name="action_go">Categorize</string>
+    <string name="baking_title">Image Categorizer</string>
     <string name="label_prompt">Prompt</string>
-    <string name="prompt_placeholder">Provide a recipe for the baked goods in the image</string>
+    <string name="prompt_placeholder">Categorize this image</string>
     <string name="image1_description">Cupcake</string>
     <string name="image2_description">Cookies</string>
     <string name="image3_description">Cake</string>
-    <string name="results_placeholder">(Results will appear here)</string>
+    <string name="results_placeholder">(Category will appear here)</string>
+    <string name="categorize_prompt">Identify a suitable Category for the screenshot and display that as one word. Since this is a Screenshot analyzer it should be descriptive like "ChatGPT Screenshot","Insta Screenshot","Whatsapp Screenshot","Google AI Mode Screenshot","Banking Website Screenshot","Gaming Website Screenshot". Read the text in the image for more context.Strictly Return One Word considering the text inside it.</string>
 </resources>
